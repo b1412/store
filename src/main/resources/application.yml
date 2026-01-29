@@ -1,0 +1,19 @@
+server:
+  port: 8080
+spring:
+  application:
+    name: store
+  datasource:
+    driver-class-name: com.mysql.cj.jdbc.Driver
+    url: jdbc:mysql://localhost:3306/store?characterEncoding=utf8
+    username: admin
+    password: admin
+  jpa:
+    hibernate:
+      ddl-auto: update
+    properties:
+      hibernate:
+        format_sql: true
+        globally_quoted_identifiers: true
+    open-in-view: true
+
